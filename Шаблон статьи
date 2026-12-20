@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Перелом вертлужной впадины: почему это сложно — Кузьмин И. В.</title>
+  <meta name="description" content="Разбор: механизмы, диагностика, когда оперируют переломы вертлужной впадины.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="site-nav"><ul>
+        <li><a href="/">Главная</a></li>
+        <li><a href="/pages/statyi.html">Статьи</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="wrap article">
+        <p class="article-meta">14 марта 2025 · травматология</p>
+        <h1>Перелом вертлужной впадины: почему это сложно</h1>
+        <p>Вступление: 3–4 предложения, что это за травма и почему про неё забывают.</p>
+        <h2>Механизм травмы</h2>
+        <p>Текст.</p>
+        <h2>Диагностика</h2>
+        <p>Текст.</p>
+        <h2>Когда оперируют</h2>
+        <p>Текст.</p>
+        <p class="disclaimer">Информация не заменяет консультацию врача.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><p class="disclaimer">© Кузьмин И. В., 2025</p></div>
+  </footer>
+</body>
+</html>
