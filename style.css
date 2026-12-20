@@ -1,0 +1,93 @@
+/* ============ ПЕРЕМЕННЫЕ ============ */
+/* меняете здесь — меняете везде. Силa жизни: --maxw, --accent */
+:root{
+  --ink:#14211f;        /* основной текст */
+  --muted:#5c6b69;      /* вторичный текст */
+  --bg:#fbfaf8;         /* фон */
+  --tint:#f1efe9;       /* фон секции */
+  --accent:#0b6b66;
+  --radius:14px;
+  --maxw:1040px;
+}
+
+/* ============ БАЗА ============ */
+/* box-sizing: padding входит в ширину. Без этого все расчёты плывут */
+*, *::before, *::after { box-sizing: border-box; }
+body{
+  margin:0;
+  font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+}
+img{ max-width:100%; height:auto; }
+a{ color:var(--accent); }
+/* h1-h3 по умолчанию огромные с отступами — задаём свои */
+h1,h2,h3{ line-height:1.15; letter-spacing:-.02em; margin:0 0 .5em; }
+h2{ font-size:1.35rem; }
+h3{ font-size:1.05rem; }
+p{ margin:0 0 1em; }
+
+/* ============ КАРКАС ============ */
+/* .wrap — общий контейнер. Используется в каждой секции */
+.wrap{ max-width:var(--maxw); margin-inline:auto; padding-inline:20px; }
+.section{ padding:44px 0; }
+.section--tint{ background:var(--tint); }
+
+/* ============ ШАПКА ============ */
+.site-header{ border-bottom:1px solid #e4e1da; }
+.site-nav ul{
+  display:flex; flex-wrap:wrap; gap:4px 18px;
+  list-style:none; margin:0; padding:14px 0;
+}
+.site-nav a{ text-decoration:none; font-weight:500; }
+.site-nav a:hover{ text-decoration:underline; }
+
+/* ============ HERO ============ */
+.hero{ padding:60px 0 44px; }
+.eyebrow{ text-transform:uppercase; letter-spacing:.08em; font-size:.78rem; color:var(--muted); }
+.hero h1{ font-size:clamp(1.9rem,6vw,2.9rem); }
+.lead{ font-size:1.1rem; color:var(--muted); max-width:44ch; }
+.hero-actions{ display:flex; flex-wrap:wrap; gap:12px; }
+.btn{
+  display:inline-block; padding:13px 22px; border-radius:var(--radius);
+  background:var(--accent); color:#fff; text-decoration:none; font-weight:600;
+}
+.btn--ghost{ background:transparent; border:1px solid #cfdcd9; color:var(--accent); }
+
+/* ============ КАРТОЧКИ ============ */
+/* grid по умолчанию в 1 колонку. Расширяем в @media ниже */
+.cards{ display:grid; gap:16px; }
+.card{
+  background:#fff; border:1px solid #e6e3dc; border-radius:var(--radius);
+  padding:18px 20px;
+}
+.card p{ margin:0; color:var(--muted); font-size:.95rem; }
+
+/* ============ РАССТАВКА «ФИЛО + ТЕКСТ» ============ */
+/* на мобильном — колонка, на большом — 2 колонки */
+.split{ display:grid; gap:24px; }
+
+/* ============ СПИСКИ / FAQ ============ */
+ul.plain{ list-style:none; padding:0; }
+ul.plain li{ padding:10px 0; border-bottom:1px solid #e6e3dc; }
+details{ border-bottom:1px solid #e6e3dc; padding:14px 0; }
+summary{ cursor:pointer; font-weight:600; }
+details p{ color:var(--muted); margin-top:.8em; }
+
+/* ============ СТАТЬЯ ============ */
+.article{ max-width:68ch; }        /* строка ~70 символов читаема */
+.article h2{ margin-top:1.7em; }
+.article-meta{ color:var(--muted); font-size:.9rem; }
+.disclaimer{ font-size:.85rem; color:var(--muted); }
+
+/* ============ ФУТЕР ============ */
+.site-footer{ border-top:1px solid #e4e1da; padding:28px 0 40px; font-size:.95rem; }
+
+/* ============ ДЕСКТОП ============ */
+/* mobile-first: базовые правила выше = телефон. Здесь только надстройки */
+@media (min-width:820px){
+  .hero{ padding:96px 0 64px; }
+  .cards--3{ grid-template-columns:repeat(3,1fr); }
+  .split{ grid-template-columns:1fr 1.2fr; align-items:center; }
+  .site-nav ul{ gap:24px; }
+}
