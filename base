@@ -1,0 +1,10 @@
+kuzmin-site/            ← корень git-репозитория
+├── index.html
+├── style.css
+├── pages/
+│   ├── vrach.html
+│   ├── lechim.html
+│   ├── statyi.html
+│   └── 2025-03-pereom-vertezka.html
+└── images/
+    └── igor.jpg
